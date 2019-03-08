@@ -50,7 +50,7 @@ The description of the PR should contain the following headings and correspondin
 
 **Example**
 
-![](https://github.com/andela/bestpractices/raw/master/img/git-naming.png)
+![](https://github.com/codingpop/best-practices/blob/master/git-naming.png?raw=true)
 
 ### Commits
 
