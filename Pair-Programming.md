@@ -31,10 +31,6 @@ Consider doing TDD with Ping Pong Pairing: http://c2.com/cgi/wiki?PairProgrammin
 * Other person makes the test pass, then writes the next failing test.  Say "Pong" and switch drivers
 * Repeat...
 
-# Remote Pairing
-
-There's a separate page on [Remote Pairing](https://github.com/andela/bestpractices/wiki/Remote-Pairing)
-
 # Links
 
 * http://guide.agilealliance.org/guide/pairing.html
